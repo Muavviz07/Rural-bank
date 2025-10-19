@@ -1,0 +1,222 @@
+{% extends 'base.html' %}
+{% block content %}
+<style>
+  /* Simple card hover effect */
+  .card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  }
+</style>
+
+<!-- Hero Section -->
+<div class="text-white rounded-3 mb-5" style="background: linear-gradient(45deg, var(--bs-primary), #6f42c1);">
+  <div class="container-fluid py-5 text-center">
+    <h1 class="display-4 fw-bold mb-3">Welcome to RuralBank</h1>
+    <p class="lead mb-4 col-md-8 mx-auto">Your trusted partner for simple, secure, and accessible banking in rural communities.</p>
+    <div>
+      <a class="btn btn-light btn-lg" href="{{ url_for('register') }}">Create Account</a>
+    </div>
+  </div>
+</div>
+
+<!-- Features Section -->
+<div class="py-5">
+  <h2 class="text-center mb-4">Our Features</h2>
+  <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3">
+    <div class="col">
+      <div class="card text-center h-100 shadow-sm card-hover">
+        <div class="card-body">
+          <i class="bi bi-shield-lock fs-1 text-primary"></i>
+          <h5 class="card-title mt-3">Secure Transactions</h5>
+          <p class="card-text">Easily deposit, withdraw, and transfer funds with peace of mind. Your security is our priority.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card text-center h-100 shadow-sm card-hover">
+        <div class="card-body">
+          <i class="bi bi-cash-coin fs-1 text-success"></i>
+          <h5 class="card-title mt-3">Easy Loan Applications</h5>
+          <p class="card-text">Apply for personal or agricultural loans through a simple and transparent process.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card text-center h-100 shadow-sm card-hover">
+        <div class="card-body">
+          <i class="bi bi-receipt fs-1 text-info"></i>
+          <h5 class="card-title mt-3">Effortless Bill Payments</h5>
+          <p class="card-text">Pay your utility bills, and more, directly from your account. No more long queues.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card text-center h-100 shadow-sm card-hover">
+        <div class="card-body">
+          <i class="bi bi-layout-text-sidebar-reverse fs-1 text-warning"></i>
+          <h5 class="card-title mt-3">Insightful Dashboard</h5>
+          <p class="card-text">A clear overview of your finances with charts, recent activity, and quick links to manage your money.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card text-center h-100 shadow-sm card-hover">
+        <div class="card-body">
+          <i class="bi bi-phone fs-1 text-danger"></i>
+          <h5 class="card-title mt-3">24/7 Account Access</h5>
+          <p class="card-text">Manage your account anytime, anywhere. Our online platform is always available for your banking needs.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card text-center h-100 shadow-sm card-hover">
+        <div class="card-body">
+          <i class="bi bi-file-earmark-pdf fs-1 text-secondary"></i>
+          <h5 class="card-title mt-3">Download Statements</h5>
+          <p class="card-text">Easily download a PDF mini-statement of your recent transactions for your personal records.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- How It Works Section -->
+<div class="py-5 bg-light-subtle rounded my-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Get Started in 3 Easy Steps</h2>
+    <div class="row text-center g-4">
+      <div class="col-md-4">
+        <div class="p-3 border-bottom border-primary border-3">
+          <i class="bi bi-person-plus-fill fs-1 text-primary"></i>
+          <h5 class="mt-3">1. Create Your Account</h5>
+          <p class="text-muted">Quickly register for a new account using our simple and secure sign-up form.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border-bottom border-success border-3">
+          <i class="bi bi-box-arrow-in-down fs-1 text-success"></i>
+          <h5 class="mt-3">2. Deposit Funds</h5>
+          <p class="text-muted">Add money to your account through our easy-to-use deposit feature.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-3 border-bottom border-info border-3">
+          <i class="bi bi-grid-1x2-fill fs-1 text-info"></i>
+          <h5 class="mt-3">3. Start Banking</h5>
+          <p class="text-muted">Explore your dashboard, pay bills, transfer funds, and manage your finances.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Apply for Cards Section -->
+<div class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">Our Card Services</h2>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-6 col-lg-5">
+        <div class="card h-100 shadow-sm card-hover">
+          <div class="card-body d-flex flex-column text-center p-4">
+            <i class="bi bi-credit-card fs-1 text-primary mb-3"></i>
+            <h5 class="card-title">Debit Card</h5>
+            <p class="card-text flex-grow-1">Access your funds easily at ATMs and make secure purchases online or in-store. Your debit card is linked directly to your RuralBank account for ultimate convenience.</p>
+            <a href="#" class="btn btn-outline-primary mt-auto">Apply Now</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-5">
+        <div class="card h-100 shadow-sm card-hover">
+          <div class="card-body d-flex flex-column text-center p-4">
+            <i class="bi bi-credit-card-2-front-fill fs-1 text-success mb-3"></i>
+            <h5 class="card-title">Credit Card</h5>
+            <p class="card-text flex-grow-1">Enjoy financial flexibility with our low-interest credit cards. Build your credit score, manage expenses, and get access to exclusive rewards and offers.</p>
+            <a href="#" class="btn btn-outline-success mt-auto">Apply Now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Interest Calculator Section -->
+<div class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <h2 class="card-title text-center mb-4">Savings Calculator</h2>
+            <p class="text-center text-muted mb-4">See how your savings can grow with us. Enter your details below to estimate your returns based on compound interest.</p>
+            <div class="row g-3 align-items-end">
+              <div class="col-md-4">
+                <label for="principal" class="form-label">Initial Deposit (₹)</label>
+                <input type="number" class="form-control" id="principal" value="10000">
+              </div>
+              <div class="col-md-4">
+                <label for="rate" class="form-label">Annual Interest Rate (%)</label>
+                <input type="number" class="form-control" id="rate" value="4.0" step="0.1">
+              </div>
+              <div class="col-md-4">
+                <label for="years" class="form-label">Time (Years)</label>
+                <input type="number" class="form-control" id="years" value="5">
+              </div>
+            </div>
+            <div class="text-center mt-4 pt-3 border-top">
+              <h4 class="fw-normal">Estimated Future Value:</h4>
+              <p id="calculatorResult" class="display-6 fw-bold text-success">₹0.00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Contact Details Section -->
+<div class="py-5 bg-light-subtle rounded my-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Get In Touch</h2>
+    <p class="lead mb-4 col-md-8 mx-auto">We are here to help. Reach out to us through any of the following channels during our business hours.</p>
+    <div class="row justify-content-center g-4">
+      <div class="col-md-4">
+        <i class="bi bi-geo-alt-fill fs-2 text-primary"></i>
+        <h5 class="mt-2">Our Office</h5>
+        <p class="text-muted mb-0">123 Banking Lane, Rural Town, 12345</p>
+      </div>
+      <div class="col-md-4">
+        <i class="bi bi-telephone-fill fs-2 text-primary"></i>
+        <h5 class="mt-2">Call Us</h5>
+        <p class="text-muted mb-0">(123) 456-7890</p>
+      </div>
+      <div class="col-md-4">
+        <i class="bi bi-envelope-fill fs-2 text-primary"></i>
+        <h5 class="mt-2">Email Us</h5>
+        <p class="text-muted mb-0">contact@ruralbank.example.com</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const principalInput = document.getElementById('principal');
+  const rateInput = document.getElementById('rate');
+  const yearsInput = document.getElementById('years');
+  const resultEl = document.getElementById('calculatorResult');
+
+  function calculateInterest() {
+    const p = parseFloat(principalInput.value) || 0;
+    const r = parseFloat(rateInput.value) / 100 || 0;
+    const t = parseInt(yearsInput.value) || 0;
+    // Compound interest formula: A = P(1 + r)^t
+    const futureValue = p * Math.pow((1 + r), t);
+    resultEl.textContent = `₹${futureValue.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+  }
+
+  [principalInput, rateInput, yearsInput].forEach(input => input.addEventListener('input', calculateInterest));
+  calculateInterest(); // Initial calculation on page load
+});
+</script>
+{% endblock %}

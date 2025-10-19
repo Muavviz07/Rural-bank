@@ -1,0 +1,6 @@
+:root[data-theme='dark']{
+  --bs-body-bg:#121212;
+  --bs-body-color:#e5e5e5;
+}
+body.dark .card{ background-color:#1e1e1e; }
+.stat-card .card-body{ min-height: 88px; }

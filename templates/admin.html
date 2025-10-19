@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Admin Dashboard</h2>
+<div class="row g-3 mb-4">
+  <div class="col-md-3"><div class="card shadow-sm"><div class="card-body"><div class="text-muted">Total Members</div><div class="fs-4 fw-bold">{{ total_members }}</div></div></div></div>
+  <div class="col-md-3"><div class="card shadow-sm"><div class="card-body"><div class="text-muted">Total Transactions</div><div class="fs-4 fw-bold">{{ total_txns }}</div></div></div></div>
+  <div class="col-md-3"><div class="card shadow-sm"><div class="card-body"><div class="text-muted">Members with Transactions</div><div class="fs-4 fw-bold">{{ members_with_txn }}</div></div></div></div>
+  <div class="col-md-3"><div class="card shadow-sm"><div class="card-body"><div class="text-muted">Members with Deposit</div><div class="fs-4 fw-bold">{{ members_with_deposit }}</div></div></div></div>
+</div>
+
+<h5 class="mt-4">Pending Loans</h5>
+<div class="table-responsive">
+  <table class="table table-striped">
+    <thead><tr><th>User</th><th>Amount</th><th>Term</th><th>Status</th><th>Actions</th></tr></thead>
+    <tbody>
+      {% for l in pending_loans %}
+      <tr>
+        <td>{{ l.user.username }}</td>
+        <td>₹{{ '%.2f'|format(l.amount) }}</td>
+        <td>{{ l.term_months }} mo</td>
+        <td>{{ l.status|title }}</td>
+        <td>
+          <a class="btn btn-sm btn-success" href="{{ url_for('admin_loan_action', loan_id=l.id, action='approve') }}">Approve</a>
+          <a class="btn btn-sm btn-outline-danger" href="{{ url_for('admin_loan_action', loan_id=l.id, action='reject') }}">Reject</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

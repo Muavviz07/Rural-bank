@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Bill Payments</h2>
+<form method="post" class="row g-3 col-md-6">
+  <div class="col-12">
+    <label class="form-label">Bill Type</label>
+    <select class="form-select" name="bill_type">
+      <option>Electricity</option>
+      <option>Water</option>
+      <option>Phone Recharge</option>
+    </select>
+  </div>
+  <div class="col-12">
+    <label class="form-label">Amount (₹)</label>
+    <input class="form-control" name="amount" type="number" step="0.01" min="0.01" required>
+  </div>
+  <div class="col-12"><button class="btn btn-info text-white">Pay Bill</button></div>
+</form>
+{% endblock %}
